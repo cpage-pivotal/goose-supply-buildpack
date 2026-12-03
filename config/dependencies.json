@@ -2,32 +2,47 @@
   "schemaVersion": 1,
   "dependencies": {
     "goose": {
-      "version": "1.61.0",
+      "version": "1.61.1",
       "failOnUpdate": true,
       "license": "Apache-2.0",
-      "purl": "pkg:github/aaif-goose/goose@1.61.0",
+      "purl": "pkg:github/aaif-goose/goose@1.61.1",
       "source": "https://github.com/aaif-goose/goose",
-      "sourceCommit": "043d1be6acfcf17c7efae8a5613497728b71de88",
+      "sourceCommit": "66a0e6ce7c1cbe7da735779adcbf2035144f2906",
       "security": {
-        "minimumSecureVersion": "1.44.0",
+        "minimumSecureVersion": "1.61.1",
         "fixedAdvisories": [
           {
             "id": "GHSA-r5pp-p5r8-466r",
             "affectedVersions": "<1.44.0",
             "url": "https://github.com/aaif-goose/goose/security/advisories/GHSA-r5pp-p5r8-466r"
+          },
+          {
+            "id": "GHSA-422j-768j-jmgx",
+            "affectedVersions": ">=1.55.0, <=1.61.0",
+            "url": "https://github.com/aaif-goose/goose/security/advisories/GHSA-422j-768j-jmgx"
+          },
+          {
+            "id": "GHSA-5pvv-4hwj-j3mj",
+            "affectedVersions": "<1.61.1",
+            "url": "https://github.com/aaif-goose/goose/security/advisories/GHSA-5pvv-4hwj-j3mj"
+          },
+          {
+            "id": "GHSA-48cx-gcc2-3hmh",
+            "affectedVersions": ">=1.0.0, <=1.61.0",
+            "url": "https://github.com/aaif-goose/goose/security/advisories/GHSA-48cx-gcc2-3hmh"
           }
         ]
       },
       "assets": {
         "amd64": {
           "filename": "goose-x86_64-unknown-linux-gnu.tar.bz2",
-          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.0/goose-x86_64-unknown-linux-gnu.tar.bz2",
-          "sha256": "493c41b6544817b4c2669c3ba465d9d7161185cacfb9088e83dc26566d36f36d"
+          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-x86_64-unknown-linux-gnu.tar.bz2",
+          "sha256": "34cd9a484a15564d3f462843359d24e4964ae328be3625024003d29f318e586c"
         },
         "arm64": {
           "filename": "goose-aarch64-unknown-linux-gnu.tar.bz2",
-          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.0/goose-aarch64-unknown-linux-gnu.tar.bz2",
-          "sha256": "535f240b1193525290045a0a10f93f42986a2999fb6e8183baecdfe17eddc1bb"
+          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-aarch64-unknown-linux-gnu.tar.bz2",
+          "sha256": "57a5480c7d71c49fb1e1153bb24f08511c2b58cb467babd7659b7020967a4067"
         }
       }
     },

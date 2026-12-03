@@ -36,7 +36,7 @@ issue is in this buildpack or in upstream goose.
 
 ### Known upstream Goose advisories
 
-As of 2026-11-25, Goose 1.61.0 is the latest upstream release and still
+As of 2026-12-03, Goose 1.61.1 is the latest upstream release and still
 contains the following RustSec findings:
 
 - `RUSTSEC-2026-0367`, `RUSTSEC-2026-0368`, `RUSTSEC-2026-0369` and

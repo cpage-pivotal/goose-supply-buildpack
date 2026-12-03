@@ -57,7 +57,7 @@ jobs:
           tool: cargo-audit@0.22.2
 
       - name: Audit pinned Goose Rust dependencies
-        # Goose 1.61.0 still contains these reviewed advisories: zip 8.6.0
+        # Goose 1.61.1 still contains these reviewed advisories: zip 8.6.0
         # (fixed in 9.0.0 and 9.0.5), already present in Goose 1.54.0,
         # quinn-proto 0.11.18 and quinn-udp 0.5.15, already present in
         # Goose 1.57.0, and cookie 0.18.2, already present in Goose 1.59.0.
