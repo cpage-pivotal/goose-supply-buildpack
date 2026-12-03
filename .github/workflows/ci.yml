@@ -60,7 +60,9 @@ jobs:
         # Goose 1.61.1 still contains these reviewed advisories: zip 8.6.0
         # (fixed in 9.0.0 and 9.0.5), already present in Goose 1.54.0,
         # quinn-proto 0.11.18 and quinn-udp 0.5.15, already present in
-        # Goose 1.57.0, and cookie 0.18.2, already present in Goose 1.59.0.
+        # Goose 1.57.0, cookie 0.18.2, already present in Goose 1.59.0, and
+        # curve25519-dalek 5.0.0 (AVX-512 backend only, which Goose's release
+        # build doesn't enable), already present in Goose 1.61.0.
         # No Goose release fixes them yet. Keep this list narrow so every
         # new advisory fails CI.
         # See SECURITY.md#known-upstream-goose-advisories.
@@ -77,7 +79,8 @@ jobs:
             --ignore RUSTSEC-2026-0546 \
             --ignore RUSTSEC-2026-0547 \
             --ignore RUSTSEC-2026-0548 \
-            --ignore RUSTSEC-2026-0594
+            --ignore RUSTSEC-2026-0594 \
+            --ignore RUSTSEC-2026-0620
 
       - name: Upload validation artifacts
         if: always()

@@ -56,6 +56,10 @@ contains the following RustSec findings:
 - `RUSTSEC-2026-0538` affects `quinn-udp` 0.5.15 and is fixed in 0.5.16.
 - `RUSTSEC-2026-0594` (private cookie nonces can repeat in processes that
   fork) affects `cookie` 0.18.2 and is fixed in 0.18.3.
+- `RUSTSEC-2026-0620` (scalar multiplication on an attacker-chosen Edwards or
+  Ristretto point can give a wrong result on the AVX-512 backend) affects
+  `curve25519-dalek` 5.0.0, which `ed25519-dalek` and `iroh-base` pull in, and
+  is fixed in 5.1.0.
 
 The first three `zip` findings were published while Goose 1.54.0 was pinned,
 which carries the same version. The `quinn` findings were published while
@@ -63,7 +67,14 @@ Goose 1.57.0 was pinned, which carries the same versions, so staying on 1.57.0
 avoids none of them. `RUSTSEC-2026-0545` to `RUSTSEC-2026-0548` and
 `RUSTSEC-2026-0594` were first reported by CI when Goose 1.61.0 was proposed;
 Goose 1.59.0 carries the same `zip` and `cookie` versions, so staying on it
-avoids none of them either. No Goose release fixes them yet.
+avoids none of them either. `RUSTSEC-2026-0620` was published on 2026-11-29
+and first reported by CI when Goose 1.61.1 was proposed; Goose 1.61.0 carries
+the same `curve25519-dalek` version, so staying on it avoids nothing. In 5.0.0
+the AVX-512 backend is compiled in only with
+`--cfg curve25519_dalek_backend="avx512"` or the `avx512ifma` and `avx512vl`
+target features, and Goose's Linux release build (`build-cli-linux.yml`, and
+its `.cargo/config.toml`) sets neither, so the binaries this buildpack installs
+use another backend. No Goose release fixes any of these yet.
 
 Goose 1.61.0 moved `rmcp` to 3.11.0 (`RUSTSEC-2026-0457`, `RUSTSEC-2026-0461`,
 `RUSTSEC-2026-0462`) and `libsqlite3-sys` to 0.40.0 (`RUSTSEC-2026-0459`),
