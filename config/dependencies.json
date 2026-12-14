@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "dependencies": {
     "goose": {
-      "version": "1.61.1",
+      "version": "1.63.0",
       "failOnUpdate": true,
       "license": "Apache-2.0",
-      "purl": "pkg:github/aaif-goose/goose@1.61.1",
+      "purl": "pkg:github/aaif-goose/goose@1.63.0",
       "source": "https://github.com/aaif-goose/goose",
-      "sourceCommit": "66a0e6ce7c1cbe7da735779adcbf2035144f2906",
+      "sourceCommit": "b36eb94b2627949b741a07834646bb6b41717061",
       "security": {
         "minimumSecureVersion": "1.61.1",
         "fixedAdvisories": [
@@ -36,13 +36,13 @@
       "assets": {
         "amd64": {
           "filename": "goose-x86_64-unknown-linux-gnu.tar.bz2",
-          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-x86_64-unknown-linux-gnu.tar.bz2",
-          "sha256": "34cd9a484a15564d3f462843359d24e4964ae328be3625024003d29f318e586c"
+          "url": "https://github.com/aaif-goose/goose/releases/download/v1.63.0/goose-x86_64-unknown-linux-gnu.tar.bz2",
+          "sha256": "0d05907fc27413e74c9b1cde6d53a3756aeffac6f2ceca17eb161e7030a4ea6e"
         },
         "arm64": {
           "filename": "goose-aarch64-unknown-linux-gnu.tar.bz2",
-          "url": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-aarch64-unknown-linux-gnu.tar.bz2",
-          "sha256": "57a5480c7d71c49fb1e1153bb24f08511c2b58cb467babd7659b7020967a4067"
+          "url": "https://github.com/aaif-goose/goose/releases/download/v1.63.0/goose-aarch64-unknown-linux-gnu.tar.bz2",
+          "sha256": "d60d2370e79d35cc60232c83f35f30a6e80798a9ba19a9f9f64f4c231225464c"
         }
       }
     },
