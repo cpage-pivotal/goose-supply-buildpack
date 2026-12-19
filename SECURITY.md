@@ -8,7 +8,7 @@ version it pins.
 | Component | Supported |
 | --- | --- |
 | Buildpack 1.0.x | Yes |
-| Goose 1.63.x bundled here | Yes |
+| Goose 1.64.x bundled here | Yes |
 | Earlier versions | No |
 
 ## Reporting a vulnerability
@@ -36,7 +36,7 @@ issue is in this buildpack or in upstream goose.
 
 ### Known upstream Goose advisories
 
-As of 2026-12-13, Goose 1.63.0 is the latest upstream release and still
+As of 2026-12-19, Goose 1.64.0 is the latest upstream release and still
 contains the following RustSec findings:
 
 - `RUSTSEC-2026-0367`, `RUSTSEC-2026-0368`, `RUSTSEC-2026-0369` and
